@@ -57,6 +57,18 @@
   text-transform: none;
 }
 
+.nav-link.nav-link-portrait {
+  text-transform: none;
+  color: var(--pink-light);
+  transition: color var(--transition-fast), transform var(--transition-fast), text-shadow var(--transition-fast);
+}
+
+.nav-link.nav-link-portrait:hover {
+  color: var(--pink-main);
+  transform: translateY(-1px);
+  text-shadow: 0 0 12px rgba(243, 166, 188, 0.35);
+}
+
 .nav-link::after {
   content: '';
   position: absolute;

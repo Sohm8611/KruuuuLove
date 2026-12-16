@@ -1,6 +1,12 @@
 /* Responsive System Across Exact Target Viewports */
 
 /* Tablets & Small Laptops (<= 1024px) */
+@media (max-width: 1180px) {
+  .nav-links {
+    gap: 1.25rem;
+  }
+}
+
 @media (max-width: 1024px) {
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
