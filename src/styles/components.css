@@ -39,7 +39,7 @@
 
 .nav-links {
   display: flex;
-  gap: 2rem;
+  gap: clamp(1rem, 1.6vw, 2rem);
   list-style: none;
 }
 
@@ -50,6 +50,7 @@
   color: var(--text-light-secondary);
   position: relative;
   padding: 0.25rem 0;
+  white-space: nowrap;
   transition: color var(--transition-fast);
 }
 
@@ -57,13 +58,15 @@
   text-transform: none;
 }
 
-.nav-link.nav-link-portrait {
+.nav-link.nav-link-portrait,
+.nav-link.nav-link-lost {
   text-transform: none;
   color: var(--pink-light);
   transition: color var(--transition-fast), transform var(--transition-fast), text-shadow var(--transition-fast);
 }
 
-.nav-link.nav-link-portrait:hover {
+.nav-link.nav-link-portrait:hover,
+.nav-link.nav-link-lost:hover {
   color: var(--pink-main);
   transform: translateY(-1px);
   text-shadow: 0 0 12px rgba(243, 166, 188, 0.35);

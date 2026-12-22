@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lost in it</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/ascii-pixel/ascii-player.css" />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: #000000;
+        overflow: hidden;
+      }
+
+      .stage {
+        width: 100vw;
+        height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        background: #000000;
+      }
+
+      #ascii-mount {
+        width: 100%;
+        max-width: 1020px;
+      }
+
+      .ascii-player__stage {
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="stage">
+      <div id="ascii-mount"></div>
+    </main>
+
+    <script type="module">
+      import { createAsciiPlayer } from "/ascii-pixel/ascii-player.js";
+
+      createAsciiPlayer("#ascii-mount", {
+        src: "/ascii-pixel/eye.MP4",
+        mode: "color",
+        fit: "contain",
+        maxWidth: 1020,
+        maxHeight: 600,
+        cols: 120,
+        controls: false,
+      });
+    </script>
+  </body>
+</html>
